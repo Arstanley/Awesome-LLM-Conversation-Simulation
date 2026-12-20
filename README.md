@@ -248,6 +248,7 @@ Key conversational datasets used for training and evaluating user simulators:
 
 - [Counterfactual Reasoning and Learning Systems: The Example of Computational Advertising](https://jmlr.org/papers/v14/bottou13a.html). `2013`
 - [An Experimental Comparison of Click Position-Bias Models](https://dl.acm.org/doi/10.1145/1341531.1341545). `2008`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 - **Data Augmentation**: Privacy-conscious synthetic dialogue generation
 - **Conversational Recommendation & Search**: Simulating user queries and preferences
