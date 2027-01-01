@@ -103,6 +103,7 @@ Persona-level simulation conditions behavior on explicit demographic, psychometr
 - [LLM Generated Persona is a Promise with a Catch](https://arxiv.org/abs/2503.16527). `2025`
 - [A Survey of Personalized Large Language Models: Progress and Future Directions](https://arxiv.org/abs/2502.11528). `2025`
 - [Character is Destiny: Can Role-Playing Language Agents Make Persona-Driven Decisions?](https://arxiv.org/abs/2404.12138). `2024`
+- [Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations](https://arxiv.org/abs/2509.16457). `2025`
 
 ### Role-play
 
